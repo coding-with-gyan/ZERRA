@@ -1,0 +1,118 @@
+.site-footer {
+  background-color: #0d0d0d; /* Deep black matching the ZERRA label */
+  color: #ffffff;
+  padding: 4rem 0;
+  font-family: inherit;
+  border-top: 4px solid #cfaa4c; /* Gold accent from the logo */
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.footer-col h4 {
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  color: #cfaa4c; /* Gold color for headers */
+  letter-spacing: 1px;
+}
+
+.mt-4 {
+  margin-top: 2.5rem;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 1rem;
+}
+
+.footer-col ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.footer-col ul li a:hover {
+  color: #61bfe8; /* Sky blue hover effect from brand colors */
+  text-decoration: underline;
+}
+
+.contact-col address {
+  font-style: normal;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.contact-col p {
+  margin-bottom: 0.5rem;
+}
+
+.contact-details {
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 2rem;
+}
+
+.contact-details p {
+  margin-bottom: 0.3rem;
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+}
+
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  color: #ffffff;
+  transition: transform 0.2s;
+}
+
+.social-icon:hover {
+  transform: translateY(-3px);
+}
+
+.social-icon.fb {
+  background-color: #1877F2;
+}
+
+.social-icon.ig {
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%,#d6249f 60%,#285AEB 90%);
+}
+
+.social-icon.tw {
+  background-color: #000000;
+}
+
+.social-icon.yt {
+  background-color: #FF0000;
+}
+
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}

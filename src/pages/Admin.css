@@ -1,0 +1,131 @@
+.admin-page {
+  padding: 3rem 2rem;
+}
+
+.admin-header {
+  margin-bottom: 3rem;
+}
+
+.admin-subtitle {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+.admin-panel {
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background: rgba(0,0,0,0.2);
+  border-bottom: 1px solid var(--surface-border);
+}
+
+.panel-header h2 {
+  font-size: 1.5rem;
+}
+
+.inventory-list {
+  padding: 0;
+}
+
+.inventory-header {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  padding: 1rem 2rem;
+  background: rgba(255,255,255,0.02);
+  font-weight: 600;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--surface-border);
+}
+
+.inventory-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  padding: 1.5rem 2rem;
+  align-items: center;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  transition: background 0.2s;
+}
+
+.inventory-row:hover {
+  background: rgba(255,255,255,0.02);
+}
+
+.inventory-row:last-child {
+  border-bottom: none;
+}
+
+.inv-product {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-weight: 600;
+}
+
+.inv-product img {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.stock-status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.stock-status.low-stock {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.stock-input {
+  background: rgba(0,0,0,0.3);
+  border: 1px solid var(--surface-border);
+  color: var(--text-main);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  width: 100px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.stock-input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(0, 242, 254, 0.2);
+}
+
+.alert {
+  margin: 1.5rem 2rem 0;
+  padding: 1rem;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.success-alert {
+  background: rgba(0, 230, 118, 0.1);
+  border: 1px solid var(--success);
+  color: var(--success);
+}
+
+@media (max-width: 768px) {
+  .inventory-header, .inventory-row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .inventory-header {
+    display: none;
+  }
+  
+  .inventory-row {
+    padding: 1.5rem;
+  }
+}
